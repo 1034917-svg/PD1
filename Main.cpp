@@ -1,21 +1,26 @@
 #include <iostream> 
 
-int main(){
+int calculator(int varA, int varB);
 
+int main(){
     int var1;
     int var2;
     int answer;
 
+while (true){
+    calculator(var1, var2);
+    }
+    
+        return 1;
+}
+
+void  calculator(int varA, int varB){
     std:: cout << "what is the first number: ";
-    std::cin >> var1;
+    std::cin >> varA;
     std:: cout << "what is the second number: ";
-    std::cin >> var2;
+    std::cin >> varB;
+    
+    int answer = varA + varB;    
 
-    answer = var1 + var2;
-
-    std::cout << var1 << " + " << var2 << " = " << answer << "\n";
-
-
-
-    return 1;
+        std::cout << var1 << " + " << var2 << " = " << answer << "\n";
 }
